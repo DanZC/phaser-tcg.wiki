@@ -44,6 +44,8 @@ It should install all of the dependencies. If not, type:
 
 # Running the server
 
+Navigate to the main folder. (it should be the one with server.js)
+
 In the console type:
  
 `node server.js`
@@ -51,3 +53,13 @@ In the console type:
 Open a web browser and navigate to localhost:8081
 
 You should see the app!
+
+# Updating to the latest commit
+
+Navigate to the main folder. (it should be the one with server.js)
+
+In the console type:
+
+`git pull`
+
+This should update it to the latest commit.
